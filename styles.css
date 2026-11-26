@@ -1,0 +1,22 @@
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login_box {
+    height: 500px;
+    width: 500px;
+    border: 1px solid black;
+}
+
+.login_form {
+    display: grid;
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+    grid-template-columns: 250px 250px;
+    grid-template-rows: 100px;
+}
